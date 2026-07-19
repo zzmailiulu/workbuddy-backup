@@ -1,0 +1,16 @@
+{
+  "source_folder": "D:\\Users\\Administrator\\Desktop\\微信收藏夹临时文档",
+  "dest_folder": "D:\\Users\\Administrator\\Desktop\\精选材料",
+  "classification_method": "keyword",
+  "naming_rule": {
+    "format": "{category}_{title}_{index}",
+    "date_format": "%Y-%m-%d",
+    "separator": "_",
+    "index_digits": 2
+  },
+  "supported_extensions": [".pdf", ".docx", ".doc", ".txt", ".md"],
+  "backup_enabled": true,
+  "backup_folder": "D:\\Users\\Administrator\\Desktop\\精选材料\\_backup",
+  "preview_before_action": true,
+  "convert_doc_to_docx": true
+}

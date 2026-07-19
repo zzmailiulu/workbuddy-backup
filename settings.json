@@ -1,0 +1,39 @@
+{
+  "claw": {
+    "channels": {
+      "wechatmp": {
+        "enabled": true,
+        "connectionMode": "webhook",
+        "artifactUploadEnabled": true
+      },
+      "weixinClawBot": {
+        "enabled": true,
+        "channelId": "65bd33a0364a@im.bot",
+        "botToken": "65bd33a0364a@im.bot:0600005c4fac733e87340e0f314dd85b2f24c8",
+        "baseUrl": "https://ilinkai.weixin.qq.com",
+        "accountId": "65bd33a0364a@im.bot",
+        "userId": "o9cq80zmr3IwkuUK6kq9p_wDPQBw@im.wechat",
+        "connectionMode": "polling"
+      }
+    },
+    "users": {},
+    "legacyOwnerUid": "e7906c41-6c9b-41c2-8776-6b5a56ff2f51"
+  },
+  "enabledPlugins": {
+    "ppt-implement@cb_teams_marketplace": true
+  },
+  "sandbox": {
+    "extraAllowWrite": [
+      "~/.tencent-cloudq",
+      "~/.andonq",
+      "~/.xiaoe-cloud",
+      "~/.config/wecom/",
+      "~/.lark-cli",
+      "~/.lark-channel/",
+      "~/.dws",
+      "/tmp/dws-cache",
+      "~/.tmeet",
+      "~/Library/Application Support/tmeet"
+    ]
+  }
+}
